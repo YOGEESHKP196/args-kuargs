@@ -1,0 +1,30 @@
+print(True)
+print(False)
+print("Dare")
+print(bool('23'))
+print(type(True))
+print(bool('yogee'))
+print(bool())
+print(bool(23))
+print(bool(0))
+print(bool([]))
+print(bool(1))
+
+print("problem1")
+name = "Chandan S"
+print("chandan" in name)
+print("Chandan" in name)
+print("S" in name)
+print("Uniquota" in name)
+print('and' in name)
+
+print("Problem 2")
+my_age = 19
+your_age =20
+print(my_age>your_age)
+print(my_age<your_age)
+print(19>25)
+print(19==25)
+print(25==25)
+print(25!=25)
+print(20!=25)
